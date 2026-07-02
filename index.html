@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b0e13" />
+<title>Media Kit — Neto Lopez</title>
+<meta name="description" content="Media kit para marcas: audiencia, nichos y perfil comprador del canal de Neto Lopez — tech, gaming y streaming para México." />
+<style>
+  :root{
+    --bg:#0b0e13;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.09);
+    --border-2:rgba(255,255,255,.16);--text:#f5f7fa;--muted:#98a2b3;
+    --brand:#6c5ce7;--brand-2:#8a7bff;--accent:#00d1b2;
+    --ease:cubic-bezier(.4,0,.2,1);--spring:cubic-bezier(.34,1.4,.5,1);
+  }
+  *{box-sizing:border-box;margin:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;letter-spacing:-.01em;line-height:1.5;
+    background-image:
+      radial-gradient(60% 50% at 50% -10%,rgba(108,92,231,.22),transparent 70%),
+      radial-gradient(45% 40% at 100% 0%,rgba(0,209,178,.10),transparent 70%);
+    background-attachment:fixed;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:28px 20px 64px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:40px}
+  .top .name{font-weight:800;letter-spacing:-.02em;font-size:18px}
+  .badge{font-size:12px;color:var(--muted);border:1px solid var(--border);padding:6px 12px;border-radius:999px}
+
+  .hero{padding:36px 0 28px;text-align:center}
+  .hero h1{font-size:clamp(30px,6vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1.05}
+  .hero h1 .grad{background:linear-gradient(135deg,#fff,var(--brand-2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .hero p{color:var(--muted);font-size:clamp(16px,2.5vw,20px);max-width:660px;margin:16px auto 0}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
+  @media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:22px;text-align:center;backdrop-filter:blur(12px);transition:transform .35s var(--ease),border-color .35s var(--ease)}
+  .stat:hover{transform:translateY(-3px);border-color:var(--border-2)}
+  .stat .big{font-size:30px;font-weight:800;letter-spacing:-.02em}
+  .stat .lbl{color:var(--muted);font-size:13px;margin-top:6px}
+
+  .section{margin:44px 0}
+  .section h2{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:700;margin-bottom:16px}
+  .callout{background:linear-gradient(135deg,rgba(108,92,231,.14),rgba(0,209,178,.08));border:1px solid var(--border);border-radius:20px;padding:22px 24px}
+  .callout b{color:#fff}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:22px;backdrop-filter:blur(12px);transition:transform .35s var(--ease),border-color .35s var(--ease)}
+  .card:hover{transform:translateY(-3px);border-color:var(--border-2)}
+  .card .kpi{font-size:20px;font-weight:800;color:var(--accent)}
+  .card .h{font-weight:700;margin:4px 0 12px;font-size:17px}
+  .vid{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:7px 0;border-top:1px solid var(--border)}
+  .vid .t{color:var(--muted)}
+  .vid .v{font-weight:700;white-space:nowrap}
+
+  .tags{display:flex;flex-wrap:wrap;gap:10px}
+  .tag{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+  .tag .em{color:var(--accent)}
+
+  .sponsors{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:640px){.sponsors{grid-template-columns:1fr}}
+  .srow{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px 18px}
+  .srow .cat{font-weight:700;font-size:15px}
+  .srow .ex{color:var(--muted);font-size:13px;margin-top:3px}
+
+  .cta{margin-top:44px;text-align:center;background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:40px 24px;backdrop-filter:blur(12px)}
+  .cta h3{font-size:26px;font-weight:800;letter-spacing:-.02em}
+  .cta p{color:var(--muted);margin:10px auto 22px;max-width:460px}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;font-weight:700;
+    padding:15px 30px;border-radius:14px;text-decoration:none;box-shadow:0 8px 30px rgba(108,92,231,.45);
+    transition:transform .18s var(--spring),filter .2s var(--ease)}
+  .btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+  footer{color:var(--muted);font-size:13px;text-align:center;margin-top:40px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="name">Neto Lopez</div>
+    <div class="badge">Media Kit · Tech · Gaming · Streaming</div>
+  </div>
+
+  <section class="hero">
+    <h1>Audiencia mexicana con <span class="grad">alta intención de compra</span></h1>
+    <p>Tecnología, gaming y streaming para el mercado LATAM. Compradores de prepago que hacen clic y convierten — no tráfico de paso.</p>
+  </section>
+
+  <div class="stats">
+    <div class="stat"><div class="big">105,935</div><div class="lbl">suscriptores</div></div>
+    <div class="stat"><div class="big">549.4K</div><div class="lbl">vistas · últimos 28 días</div></div>
+    <div class="stat"><div class="big">11K h</div><div class="lbl">tiempo de reproducción / 28 días</div></div>
+    <div class="stat"><div class="big">🇲🇽 MX</div><div class="lbl">audiencia principal</div></div>
+  </div>
+
+  <section class="section">
+    <div class="callout">
+      <b>Audiencia estable y recurrente.</b> El canal recibe entre <b>528K y 744K vistas cada 28 días</b> de forma consistente — no picos virales de un solo video, sino espectadores que <b>vuelven cada semana</b>. Para una marca, eso es exposición repetida al mismo comprador mexicano: mucho más valioso que alcance de una sola vez.
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Nichos de contenido · top videos (28 días)</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="kpi">Canjeo de códigos gaming</div>
+        <div class="h">Roblox · Robux · PS5 · Minecoins</div>
+        <div class="vid"><span class="t">Canjear código de Roblox</span><span class="v">40.3K</span></div>
+        <div class="vid"><span class="t">Canjear tarjeta PS5</span><span class="v">18.7K</span></div>
+        <div class="vid"><span class="t">Comprar Robux con tarjeta</span><span class="v">12.1K</span></div>
+      </div>
+      <div class="card">
+        <div class="kpi">Streaming prepago</div>
+        <div class="h">VIX · Paramount+ · Netflix · Roku</div>
+        <div class="vid"><span class="t">Suscribirse a VIX Premium</span><span class="v">32.5K</span></div>
+        <div class="vid"><span class="t">Activar VIX con Izzi</span><span class="v">11.6K</span></div>
+        <div class="vid"><span class="t">Activar Paramount Plus</span><span class="v">7.0K</span></div>
+      </div>
+      <div class="card">
+        <div class="kpi">Setup y gaming técnico</div>
+        <div class="h">Consola · hardware · configuración</div>
+        <div class="vid"><span class="t">Cartucho de Switch</span><span class="v">24.8K</span></div>
+        <div class="vid"><span class="t">Registrar tu celular (MX)</span><span class="v">13.1K</span></div>
+        <div class="vid"><span class="t">Jugar OROCHI IORI en KOF 97</span><span class="v">10.8K</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Perfil de la audiencia</h2>
+    <div class="tags">
+      <div class="tag">🇲🇽 <span class="em">México</span> / LATAM</div>
+      <div class="tag">Español nativo</div>
+      <div class="tag"><span class="em">Comprador de prepago</span></div>
+      <div class="tag">Alta intención en el clic</div>
+      <div class="tag">Gaming + streaming + tech</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Marcas con encaje directo</h2>
+    <div class="sponsors">
+      <div class="srow"><div class="cat">Streaming</div><div class="ex">VIX · HBO Max · Disney+ · Crunchyroll · Paramount+</div></div>
+      <div class="srow"><div class="cat">Reventa de tarjetas gaming</div><div class="ex">Kinguin · Eneba · G2A</div></div>
+      <div class="srow"><div class="cat">VPN LATAM</div><div class="ex">Surfshark · NordVPN</div></div>
+      <div class="srow"><div class="cat">Telefonía móvil México</div><div class="ex">Movistar · AT&amp;T México</div></div>
+      <div class="srow"><div class="cat">Wallets / pagos</div><div class="ex">Mercado Pago</div></div>
+      <div class="srow"><div class="cat">Hardware / periféricos</div><div class="ex">Nintendo · Razer · Logitech</div></div>
+    </div>
+  </section>
+
+  <div class="cta">
+    <h3>¿Marca interesada?</h3>
+    <p>Mira los datos, elige el nicho que encaja con tu producto y cerramos una campaña medida. Sin pitch largo: los números ya están acá.</p>
+    <a class="btn" href="https://wa.me/[NUMERO_WHATSAPP]">Hablar por WhatsApp</a>
+  </div>
+
+  <footer>Neto Lopez · Tech · Gaming · Streaming · Media kit — datos de los últimos 28 días</footer>
+</div>
+</body>
+</html>
